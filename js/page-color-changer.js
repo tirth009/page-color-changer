@@ -29,3 +29,5 @@ function handleSliderInput() {
 redSlider.addEventListener("input", handleSliderInput);
 greenSlider.addEventListener("input", handleSliderInput);
 blueSlider.addEventListener("input", handleSliderInput);
+// ------------------- INITIAL SETUP -------------------
+updateBackgroundColor();
