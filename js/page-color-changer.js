@@ -19,3 +19,13 @@ function updateBackgroundColor() {
 
     console.log("Updated colour →", rgb);
 }
+
+// ------------------- EVENT HANDLERS -------------------
+
+function handleSliderInput() {
+    updateBackgroundColor();
+}
+
+redSlider.addEventListener("input", handleSliderInput);
+greenSlider.addEventListener("input", handleSliderInput);
+blueSlider.addEventListener("input", handleSliderInput);
